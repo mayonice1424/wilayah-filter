@@ -35,7 +35,7 @@ const Navbar = ({
 ].filter(Boolean);
 
   return (
-    <nav className="breadcrumb text-gray-500 p-4 border-b-2 border-gray-100">
+    <nav className={className}>
       <div className="mt-2">
        <span className="mr-4">
           {breadcrumbItems.map((item, index) => {
