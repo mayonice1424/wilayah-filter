@@ -16,6 +16,7 @@ const Layout = () => {
 
       <div className="w-full flex flex-col bg-[#FEFEFE]">
       <Navbar
+        className="breadcrumb text-gray-500 p-4 border-b-2 border-gray-100"
         selectedProvince={selectedProvince}
         selectedRegency={selectedRegency}
         selectedDistrict={selectedDistrict}

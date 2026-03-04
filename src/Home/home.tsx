@@ -34,7 +34,7 @@ const Home = () => {
   ];
 
   return (
-    <div className="w-full h-full flex justify-evenly flex-col text-center items-center">
+    <main className="w-full h-full flex justify-evenly flex-col text-center items-center">
       {locationData.map((item, index) => (
         <div key={index} className="text-sm font-light mb-4 tracking-widest">
           <div className="text-blue-400 font-medium">
@@ -45,7 +45,7 @@ const Home = () => {
           </div>
         </div>
       ))}
-    </div>
+    </main>
   );
 };
 

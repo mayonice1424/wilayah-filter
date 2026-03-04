@@ -5,9 +5,11 @@ type NavbarProps = {
   provinces: any[];
   regencies: any[];
   districts: any[];
+  className?: string;
 };
 
 const Navbar = ({
+  className,
   selectedProvince,
   selectedRegency,
   selectedDistrict,
@@ -33,7 +35,7 @@ const Navbar = ({
 ].filter(Boolean);
 
   return (
-    <nav className=" text-gray-500 p-4 border-b-2 border-gray-100">
+    <nav className="breadcrumb text-gray-500 p-4 border-b-2 border-gray-100">
       <div className="mt-2">
        <span className="mr-4">
           {breadcrumbItems.map((item, index) => {
